@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from src.chain import build_chain; print\\('chain OK'\\)\")",
+      "Bash(python -c \"from src.ingest import ingest; print\\('ingest OK'\\)\")"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "docs-langchain",
+    "reference-langchain"
+  ]
+}
